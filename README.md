@@ -2,6 +2,11 @@
 
 Open-source Higgsfield on ComfyUI: every app is one folder, every model is open weights.
 
+> **Fork notice:** This repository is a fork of upstream [`neuregex/freefield`](https://github.com/neuregex/freefield). Additions in this fork:
+> - **H3 Combat app (`apps/h3-combat`)**: MiniMax H3 hybrid Ref2VA + SelfLift combat workflow with native audio, scene presets, SHA-256-verified direct HTTPS model downloads (`infra/model_download.py`), and `omit_when` optional file loader pruning.
+> - **ComfyUI 0.46.4 runtime**: Upgraded pinned ComfyUI commit with `torchaudio` and `vae_approx` support.
+> - **NVMe model download staging**: Container `/tmp` staging (`HF_HUB_DISABLE_XET=1`), per-file Modal volume commits, optional model download handling, and a 5-minute Modal scaledown window.
+
 **[Watch the 2-minute demo video](https://youtu.be/N7mv2v3Txeo)** · [![Discord: join the community](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/HxfP9TnctJ)
 
 ![The web app: the Video menu, Cinema Studio Video with the lab's example loaded and its camera moves, then the result playing in the Library tab](docs/media/ui-demo.webp)
